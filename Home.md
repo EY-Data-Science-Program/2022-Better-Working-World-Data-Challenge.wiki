@@ -4,12 +4,12 @@
 
 This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage a data and analytics environment for completing the Challenge. 
 
-To get started on the Challenge, read the briefing provided on the challenge site and then watch [From sign up to submission in 20 minutes flat on Microsoft Azure](https://youtu.be/FxCjDc0GRxI). If you are a student, be sure to [redeem your complementary Azure credits](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/wiki/1a.-Creating-an-Azure-for-Students-subscription)! The credits are available even if you've previously had a Azure for Students account.
+To get started on the Challenge, read the briefing provided on the challenge site and then watch `[From sign up to submission in 20 minutes flat on Microsoft Azure](https://youtu.be/FxCjDc0GRxI)`. If you are a student, be sure to [redeem your complementary Azure credits](https://github.com/EY-Data-Science-Program/2022-Better-Working-World-Data-Challenge/wiki/1a.-Creating-an-Azure-for-Students-subscription)! The credits are available even if you've previously had a Azure for Students account.
 
-We encourage you to join the conversation on the [Discussion Board](https://github.com/EY-Data-Science-Program/2021-Better-Working-World-Data-Challenge/discussions) where you can submit questions if you need help.
+We encourage you to join the conversation on the [Discussion Board](https://github.com/EY-Data-Science-Program/2022-Better-Working-World-Data-Challenge/discussions) where you can submit questions if you need help.
 
 ## What technical support do you need?
-We'd like to provide the best technical support available to help you complete the Challenge - [tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8) and any help you need so that we can tailor the resources we offer you.
+We'd like to provide the best technical support available to help you complete the Challenge - `[tell us about your technology setup](https://forms.office.com/r/CfvHqVtzW8)` and any help you need so that we can tailor the resources we offer you.
 
 ## Contents
 
