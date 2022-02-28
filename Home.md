@@ -2,7 +2,7 @@
 
 ## Welcome!
 
-This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage a data and analytics environment for completing the Challenge. 
+This github repository has been created for participants in the Better Working World Data Challenge. The repository contains code and documentation used to set up and manage a data and analytics environment for completing the Challenge. For further information on the challenge itself, please refer to the [EY Challenge Website](https://challenge.ey.com/).
 
 To get started on the Challenge, read the briefing provided on the challenge site and then begin the steps outlined in this wiki. If you are a student, be sure to redeem your complementary Azure credits through the EY Data Challenge Platform! The credits are available even if you've previously had a Azure for Students account.
 
