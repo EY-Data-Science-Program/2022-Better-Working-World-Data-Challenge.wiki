@@ -8,6 +8,8 @@ To get started on the Challenge, read the briefing provided on the challenge sit
 
 We encourage you to join the conversation on the [Discussion Board](https://github.com/EY-Data-Science-Program/2022-Better-Working-World-Data-Challenge/discussions) where you can submit questions if you need help.
 
+View the [Challenge 1](https://github.com/EY-Data-Science-Program/2022-Better-Working-World-Data-Challenge/blob/main/notebooks/level_1_challenge/challenge_1_benchmark.ipynb) and [Challenge 2](https://github.com/EY-Data-Science-Program/2022-Better-Working-World-Data-Challenge/blob/main/notebooks/level_2_challenge/challenge_2_benchmark.ipynb) benchmark notebooks we've created to help you get started on your data science journey.
+
 ## Contents
 
 EY has been working closely with NASA and Microsoft to provide a suitable environment for developing your solution to the Challenge. Check out the menu on the right to deploy your very own instance of the environment which contains all the data and technology you need.
